@@ -11,7 +11,7 @@
 #include "Sprites.h"
 #include "Music.h"
 
-#define CHARTH_VERSION "1.0"
+#define CHARTH_VERSION "1.1"
 
 enum { COLS = 12, ROWS = 18, CELL = 6, OX = 2, OY = 2, SHIPY = OY + ROWS * CELL, PX = 78 };   // PX: the side panel
 enum Col : uint8_t { C_BG, C_C1, C_C2, C_C3, C_C4, C_L1, C_L2, C_L3, C_L4, C_D1, C_D2, C_D3, C_D4, C_TEXT, C_SCAN, C_FRAME };

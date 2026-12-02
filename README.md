@@ -47,8 +47,10 @@ the best score. If the board cannot save, the pause menu says SAVING IS OFF.
 
 ## Install
 
-- **On the SD card:** copy `dist/CHarth.CHG` to `GAMES\GAMES\` on your CHGame's card.
-- **As a package:** `dist/CHarth.chgame` installs through the CHGame tools (`chgame cart ...`).
+Supports CHGame Rev0 and Rev1/1.5 (CHGame 0.4.1). Rev1 is untested on real hardware.
+
+- **On the SD card:** copy the `.CHG` for your board (`dist/CHarth-1.1-rev0.CHG` or `-rev1.CHG`) to `GAMES\GAMES\` on your CHGame's card.
+- **As a package:** `dist/CHarth.chgame` (one file, a build for each board) installs through the CHGame tools (`chgame cart ...`).
 - **Straight to the board:** `./cl upload` builds and flashes it.
 
 ## Building
