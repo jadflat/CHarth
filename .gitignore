@@ -2,3 +2,7 @@ out/
 build/
 __pycache__/
 *.pyc
+block-clearing.md
+block-patterns*.md
+block-patterns-samples.json
+arcade-shapes.md

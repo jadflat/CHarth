@@ -1,0 +1,24 @@
+# CHarth clearing test c3_subrow: flat 4x2 inside a frame, legs one lower (GB E3): no clear on the GB. Generated; `say X p c r` places a piece, `say C c` moves the ship, `say D` dumps the field.
+step 30
+tap A
+step 40
+say Z
+say X 2 4 6
+step 2
+snap c3_subrow_0
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c3_subrow_1_c5
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c3_subrow_2_c6
+say D
+step 40
+snap c3_subrow_end
+say D

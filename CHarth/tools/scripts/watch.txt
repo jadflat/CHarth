@@ -1,0 +1,124 @@
+step 140
+tap A
+step 60
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold LEFT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+hold RIGHT
+step 3
+release
+tap A
+step 25
+snap w_end

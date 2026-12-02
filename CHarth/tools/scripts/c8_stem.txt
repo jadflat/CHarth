@@ -1,0 +1,36 @@
+# CHarth clearing test c8_stem: 5 wide, stem in the middle (GB E7): 5x2 clears. Generated; `say X p c r` places a piece, `say C c` moves the ship, `say D` dumps the field.
+step 30
+tap A
+step 40
+say Z
+say X 1 3 6
+step 2
+snap c8_stem_0
+say D
+say C 3
+step 1
+tap A
+step 18
+snap c8_stem_1_c3
+say D
+say C 4
+step 1
+tap A
+step 18
+snap c8_stem_2_c4
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c8_stem_3_c6
+say D
+say C 7
+step 1
+tap A
+step 18
+snap c8_stem_4_c7
+say D
+step 40
+snap c8_stem_end
+say D

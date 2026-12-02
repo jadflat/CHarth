@@ -1,0 +1,61 @@
+# CHarth clearing test c6_twobars: two bars side by side (GB E16): left 4x2 then right 4x2. Generated; `say X p c r` places a piece, `say C c` moves the ship, `say D` dumps the field.
+step 30
+tap A
+step 40
+say Z
+say X 0 2 6
+say X 0 6 6
+step 2
+snap c6_twobars_0
+say D
+say C 2
+step 1
+tap A
+step 18
+snap c6_twobars_1_c2
+say D
+say C 3
+step 1
+tap A
+step 18
+snap c6_twobars_2_c3
+say D
+say C 4
+step 1
+tap A
+step 18
+snap c6_twobars_3_c4
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c6_twobars_4_c5
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c6_twobars_5_c6
+say D
+say C 7
+step 1
+tap A
+step 18
+snap c6_twobars_6_c7
+say D
+say C 8
+step 1
+tap A
+step 18
+snap c6_twobars_7_c8
+say D
+say C 9
+step 1
+tap A
+step 18
+snap c6_twobars_8_c9
+say D
+step 40
+snap c6_twobars_end
+say D

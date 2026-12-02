@@ -1,0 +1,42 @@
+# CHarth clearing test c5_hang: col 5 one below the legs (GB E10): no clear. Generated; `say X p c r` places a piece, `say C c` moves the ship, `say D` dumps the field.
+step 30
+tap A
+step 40
+say Z
+say X 2 4 6
+step 2
+snap c5_hang_0
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c5_hang_1_c5
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c5_hang_2_c5
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c5_hang_3_c5
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c5_hang_4_c6
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c5_hang_5_c6
+say D
+step 40
+snap c5_hang_end
+say D

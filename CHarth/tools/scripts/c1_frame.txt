@@ -1,0 +1,36 @@
+# CHarth clearing test c1_frame: 4x3 frame (GB E1): clears. Generated; `say X p c r` places a piece, `say C c` moves the ship, `say D` dumps the field.
+step 30
+tap A
+step 40
+say Z
+say X 2 4 6
+step 2
+snap c1_frame_0
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c1_frame_1_c5
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c1_frame_2_c6
+say D
+say C 5
+step 1
+tap A
+step 18
+snap c1_frame_3_c5
+say D
+say C 6
+step 1
+tap A
+step 18
+snap c1_frame_4_c6
+say D
+step 40
+snap c1_frame_end
+say D
